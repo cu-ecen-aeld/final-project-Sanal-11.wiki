@@ -22,7 +22,7 @@ We'll use Flask to create a simple web interface that interacts with the kernel 
 
 # Source Code Organization
 Buildroot will be hosted at https://github.com/cu-ecen-aeld/final-project-Sanal-11.git,
-gpio char driver and flask web app be as overlay.
+Gpio char driver and Flask web app be packaged as overlays.
 
 # Team project members:
 sanal raju
