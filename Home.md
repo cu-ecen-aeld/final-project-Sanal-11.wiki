@@ -20,17 +20,16 @@ aesdsocket or aesdchar componets.
 
 gpio char driver implementaion.
 
-Shared Material
+# Shared Material
 
-Source Code Organization
-TBD: Modify the content below:
+# Source Code Organization
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
 gpio char driver code will be hosted in in a repository at [TBD]
 
 # Team project members:
-Myself - sanal raju
+sanal raju
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
