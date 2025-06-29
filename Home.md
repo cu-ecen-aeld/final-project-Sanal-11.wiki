@@ -1,6 +1,8 @@
 Welcome to the final-project-Sanal-11 wiki!
 # Project Overview - Remote-Gpio
 Remote access to control Gpio.
+(https://github.com/user-attachments/assets/499c3c71-a556-4e32-a6de-2995b3522acb)
+
 
 # Overview
 Will use Flask to create a simple web interface that interacts with the kernel driver, to the control board and that way to turn OFF or ON the connedted device. Plan dosent included the actual connected devce control(relay - device) will be an upgraded/extended plan. The aim that the project can be upgraded to control devices connected to with Realys switches or other switching devices.
@@ -9,13 +11,15 @@ Will use Flask to create a simple web interface that interacts with the kernel d
 Plan to use buildroot.
 
 # Hardware Platform
-Raspberry Pi
+Raspberry Pi-1
+https://www.raspberrypi.com/documentation/computers/getting-started.html
+https://buildroot.org/downloads/manual/manual.html
 
 # Open Source Projects Used
 Base platform buildroot packages already used in assignments.
 
 # Previously Discussed Content
-Gpio char driver implementaion, will use some of the aesdchar driver.
+Gpio char driver implementaion, will use some part of the aesdchar driver.
 We'll use Flask to create a simple web interface that interacts with the kernel driver.
 
 # Shared Material
@@ -25,7 +29,7 @@ Buildroot will be hosted at https://github.com/cu-ecen-aeld/final-project-Sanal-
 Gpio char driver and Flask web app be packaged as overlays.
 
 # Team project members:
-sanal raju
+Individual project
 
 # Schedule Page
 Include link to shared schedule wiki page below.
