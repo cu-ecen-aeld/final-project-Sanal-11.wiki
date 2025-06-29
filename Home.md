@@ -1,8 +1,8 @@
 Welcome to the final-project-Sanal-11 wiki!
 # Project Overview - Remote-Gpio
 Remote access to control Gpio.
-(https://github.com/user-attachments/assets/499c3c71-a556-4e32-a6de-2995b3522acb)
 
+<img src="https://github.com/user-attachments/assets/e7e4eeee-8bb1-4bf1-8ced-6f6d8d139ab0" alt="FinalProjectOverview" width="400"/>
 
 # Overview
 Will use Flask to create a simple web interface that interacts with the kernel driver, to the control board and that way to turn OFF or ON the connedted device. Plan dosent included the actual connected devce control(relay - device) will be an upgraded/extended plan. The aim that the project can be upgraded to control devices connected to with Realys switches or other switching devices.
