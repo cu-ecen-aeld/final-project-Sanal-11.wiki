@@ -4,7 +4,7 @@ Remote access to control Gpio.
 
 Overview
 the aim is that it the project can be upgraded to control devices connected to with Realys switches or other switching devices.
-Use socket to send command to the control board and that way to turn OFF or ON the connedted device. I am planning to implemnt the control section till gpio, the actual devce control will be the upgraded/extended plan.
+We'll use Flask to create a simple web interface that interacts with the kernel driver, to the control board and that way to turn OFF or ON the connedted device. Plann dosent included the actual connected devce control(relay - device) will be an upgraded/extended plan.
 
 # Target Build System
 Plan to use buildroot.
@@ -16,17 +16,14 @@ Raspberry Pi
 Base platform buildroot packages already used in assignments.
 
 # Previously Discussed Content
-aesdsocket or aesdchar componets.
-
-gpio char driver implementaion.
+gpio char driver implementaion, will use some of the aesdchar driver.
+We'll use Flask to create a simple web interface that interacts with the kernel driver.
 
 # Shared Material
 
 # Source Code Organization
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-gpio char driver code will be hosted in in a repository at [TBD]
+Buildroot will be hosted at [git@github.com:cu-ecen-aeld/final-project-Sanal-11.git]
+gpio char driver code will be hosted in a repository at [git@github.com:cu-ecen-aeld/final-project-Sanal-11.git]
 
 # Team project members:
 sanal raju
