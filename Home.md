@@ -32,8 +32,11 @@ It’s ideal for small to medium web projects, IoT dashboards, APIs, and quick p
 Can serve HTML pages, process forms, or send data from sensors (especially useful on a Raspberry Pi).
 
 # Source Code Organization
-Buildroot will be hosted at https://github.com/cu-ecen-aeld/final-project-Sanal-11.git,
-Gpio char driver and Flask web app be packaged as overlays.
+Gpio char driver and Flask web app be configured as external package.
+Project link: https://github.com/Sanal-11/AESD_Final_Project.git
+Build System: https://github.com/Sanal-11/AESD_Build_System.git
+Project wiki link: https://github.com/cu-ecen-aeld/final-project-Sanal-11/wiki
+Project schedule: https://github.com/users/Sanal-11/projects/2
 
 # Team project members:
 Individual project
