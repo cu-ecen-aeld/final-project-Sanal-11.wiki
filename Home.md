@@ -1,5 +1,5 @@
 Welcome to the final-project-Sanal-11 wiki!
-# Project Overview - Gpio-Local-Control
+# Project Overview - Remote-Gpio
 Remote access to control Gpio.
 
 Overview
