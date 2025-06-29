@@ -21,8 +21,8 @@ We'll use Flask to create a simple web interface that interacts with the kernel 
 # Shared Material
 
 # Source Code Organization
-Buildroot will be hosted at [https://github.com/cu-ecen-aeld/final-project-Sanal-11.git]
-gpio char driver code will be hosted in a repository at [git@github.com:cu-ecen-aeld/final-project-Sanal-11.git](https://github.com/cu-ecen-aeld/final-project-Sanal-11.git)]
+Buildroot will be hosted at https://github.com/cu-ecen-aeld/final-project-Sanal-11.git
+gpio char driver code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-Sanal-11.git
 
 # Team project members:
 sanal raju
