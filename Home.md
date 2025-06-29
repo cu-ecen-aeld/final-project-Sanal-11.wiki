@@ -29,5 +29,6 @@ gpio char driver code will be hosted in a repository at [git@github.com:cu-ecen-
 sanal raju
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Include link to shared schedule wiki page below.
+https://github.com/users/Sanal-11/projects/2
 
